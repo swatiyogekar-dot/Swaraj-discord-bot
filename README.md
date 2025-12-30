@@ -1,2 +1,0 @@
-# Swaraj-discord-bot
-Bot
